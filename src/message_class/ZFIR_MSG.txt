@@ -1,0 +1,12 @@
+" Message Class: ZFIR_MSG
+" Create in SE91 with the following messages:
+
+" Message Number | Type | Short Text
+" 001            | E    | Company code & does not exist in system
+" 002            | E    | Fiscal year must be between 2000 and 2099
+" 003            | E    | Posting period must be between 1 and 16
+" 004            | S    | Task marked as COMPLETE successfully
+" 005            | W    | No GL line items found for selected parameters
+" 006            | I    | Trial Balance balanced — Debits equal Credits
+" 007            | W    | Trial Balance out of balance — check postings
+" 008            | E    | Export to Excel failed — check authorization

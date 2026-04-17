@@ -1,0 +1,2 @@
+" ZFIR_BUKRS - Company Code Data Element
+" Create in SE11 as Data Element, domain BUKRS

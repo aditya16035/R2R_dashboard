@@ -1,0 +1,17 @@
+" ZFIR_S_AGING - AR/AP Aging Bucket Structure
+" Create in SE11 as a Structure
+
+" Fields:
+" KUNNR        TYPE KUNNR     " Customer/Vendor
+" NAME1        TYPE NAME1     " Name
+" BELNR        TYPE BELNR     " Document Number
+" BLDAT        TYPE BLDAT     " Invoice Date
+" FAEDT        TYPE FAEDT     " Due Date
+" DAYS_DUE     TYPE DBTAG     " Days Outstanding
+" AMT_CURR     TYPE DMBTR     " Current (0-30)
+" AMT_30       TYPE DMBTR     " 31-60 Days
+" AMT_60       TYPE DMBTR     " 61-90 Days
+" AMT_90PLUS   TYPE DMBTR     " 90+ Days
+" AMT_TOTAL    TYPE DMBTR     " Total Outstanding
+" WAERS        TYPE WAERS     " Currency
+" RISK_FLAG    TYPE XFELD     " High Risk Flag

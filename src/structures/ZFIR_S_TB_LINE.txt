@@ -1,0 +1,18 @@
+" ZFIR_S_TB_LINE - Trial Balance Line Structure
+" Create in SE11 as a Structure
+
+" Fields:
+" BUKRS        TYPE BUKRS     " Company Code
+" SAKNR        TYPE SAKNR     " GL Account Number
+" TXT50        TYPE TXT50     " Account Description
+" KOSAR        TYPE KOSAR     " Account Type (B/P)
+" KOSTL        TYPE KOSTL     " Cost Center
+" PRCTR        TYPE PRCTR     " Profit Center
+" DMBTR_DR     TYPE DMBTR     " Debit Amount
+" DMBTR_CR     TYPE DMBTR     " Credit Amount
+" DMBTR_BAL    TYPE DMBTR     " Balance (Dr - Cr)
+" DMBTR_PREV   TYPE DMBTR     " Previous Period Bal
+" DMBTR_VAR    TYPE DMBTR     " Variance
+" VAR_PCT      TYPE P_PRZNTS  " Variance %
+" WAERS        TYPE WAERS     " Currency
+" ALERT_FLAG   TYPE XFELD     " Alert threshold flag

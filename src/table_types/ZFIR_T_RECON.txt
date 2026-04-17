@@ -1,0 +1,2 @@
+" ZFIR_T_RECON - Table Type for Reconciliation Lines
+" Create in SE11 as a Table Type based on ZFIR_S_RECON

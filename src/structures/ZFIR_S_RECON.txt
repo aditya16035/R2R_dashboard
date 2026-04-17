@@ -1,0 +1,13 @@
+" ZFIR_S_RECON - Reconciliation Status Structure
+" Create in SE11 as a Structure
+
+" Fields:
+" RECON_TYPE   TYPE TEXT20    " Reconciliation Type
+" DESCRIPTION  TYPE TEXT50    " Description
+" GL_BALANCE   TYPE DMBTR     " GL System Balance
+" EXT_BALANCE  TYPE DMBTR     " External Balance
+" DIFFERENCE   TYPE DMBTR     " Difference
+" STATUS       TYPE TEXT10    " BALANCED / OPEN
+" COMPLETED_BY TYPE UNAME     " Completed By
+" COMPLETED_ON TYPE DATUM     " Date Completed
+" WAERS        TYPE WAERS     " Currency

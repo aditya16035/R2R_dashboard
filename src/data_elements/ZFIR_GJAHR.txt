@@ -1,0 +1,2 @@
+" ZFIR_GJAHR - Fiscal Year Data Element
+" Create in SE11 as Data Element, domain GJAHR

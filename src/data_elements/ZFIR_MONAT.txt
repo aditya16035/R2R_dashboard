@@ -1,0 +1,2 @@
+" ZFIR_MONAT - Posting Period Data Element
+" Create in SE11 as Data Element, domain MONAT

@@ -1,0 +1,2 @@
+" ZFIR_T_TB_LINE - Table Type for Trial Balance Lines
+" Create in SE11 as a Table Type based on ZFIR_S_TB_LINE
